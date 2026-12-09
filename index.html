@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zablon Obel — Computer Scientist &amp; Software Developer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Zablon Obel, Applied Computer Science graduate and full-stack web &amp; application developer specializing in Laravel, PHP, Flutter, React, and ERP portal integration."
+  />
+  <meta property="og:title" content="Zablon Obel — Computer Scientist &amp; Software Developer" />
+  <meta
+    property="og:description"
+    content="Portfolio showcasing full-stack web platforms, ERP portals, Flutter apps, and software engineering experience."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Prevent dark-mode flash on load -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('zo-theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Zablon Obel Home">
+        <span class="brand-mark" aria-hidden="true">ZO</span>
+        <span class="brand-text">
+          <strong>Zablon Obel</strong>
+          <small>Computer Scientist</small>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Software &amp; Web Development Opportunities</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="text-gradient">Zablon Obel</span>.<br />
+            I build reliable web platforms, portals &amp; apps.
+          </h1>
+
+          <p class="hero-lead">
+            Applied Computer Science graduate and full-stack developer with hands-on experience
+            building institutional web systems, Laravel &amp; Filament dashboards, ERP-integrated
+            client portals, and cross-platform Flutter applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <button
+              type="button"
+              class="btn btn-ghost"
+              data-copy-email="zablonobel08@gmail.com"
+              title="Copy email address"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Career highlights">
+            <div class="metric-item">
+              <dt>BSc Applied CS</dt>
+              <dd>3.25 GPA</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Industry Roles</dt>
+              <dd>3 Positions</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Shipped Projects</dt>
+              <dd>5+ Builds</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-visual reveal" aria-label="Profile overview card">
+          <div class="profile-card">
+            <div class="profile-photo-frame">
+              <img
+                src="assets/images/zablon-obel.png"
+                alt="Portrait of Zablon Obel"
+                width="225"
+                height="270"
+                class="profile-photo"
+              />
+            </div>
+
+            <div class="profile-meta">
+              <div class="profile-meta-header">
+                <h2>Zablon Obel</h2>
+                <span class="mono-tag">Kenya · EN / SW</span>
+              </div>
+              <p class="profile-role">Computer Scientist · Full-Stack Developer</p>
+
+              <div class="profile-stack" aria-label="Core technologies">
+                <span class="chip">Laravel</span>
+                <span class="chip">PHP</span>
+                <span class="chip">Livewire</span>
+                <span class="chip">React</span>
+                <span class="chip">Flutter</span>
+                <span class="chip">MySQL</span>
+              </div>
+
+              <div class="profile-footer-links">
+                <a href="mailto:zablonobel08@gmail.com" class="inline-link">zablonobel08@gmail.com</a>
+                <a href="tel:+254758432404" class="inline-link">+254 758 432 404</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About</span>
+          <h2 id="about-heading" class="section-title">Bridging solid computer science with practical software engineering</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p>
+              My journey in technology started from the ground up — earning a Diploma in Information
+              Communication Technology and supporting campus systems as a Computer Lab Technician before
+              completing my Bachelor of Science in Applied Computer Science at Daystar University.
+            </p>
+            <p>
+              That foundation across hardware, networking, server administration, and software architecture
+              shapes how I build today. Whether I'm integrating Microsoft Dynamics 365 Business Central ERP
+              workflows into Laravel portals, hosting production apps on Windows Server and IIS, or shipping
+              responsive Filament dashboards with Livewire and Tailwind CSS, I care deeply about reliability,
+              maintainability, and real user needs.
+            </p>
+            <p>
+              Beyond engineering, I enjoy creative design with Photoshop and AutoCAD as well as radio hosting,
+              which helps me communicate clearly across both technical teams and non-technical stakeholders.
+            </p>
+          </div>
+
+          <div class="about-cards reveal">
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Full-Stack &amp; ERP Portals</h3>
+              <p>Building institutional web platforms, multi-vendor marketplaces, Filament admin dashboards, and Business Central ERP integrations.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Systems &amp; Infrastructure</h3>
+              <p>Hands-on deployment and configuration with Windows Server, IIS hosting, Linux (Kali), MySQL databases, and campus networks (Eduroam).</p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3>Languages &amp; Collaboration</h3>
+              <p>Fluent in <strong>English</strong> and <strong>Kiswahili</strong>; experienced in GitHub pull-request workflows and cross-functional teamwork.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Experience</span>
+          <h2 id="experience-heading" class="section-title">Professional track record</h2>
+          <p class="section-subtitle">
+            Hands-on roles spanning institutional web engineering, enterprise ERP portal integration, and IT infrastructure support.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div>
+                  <div class="timeline-title-row">
+                    <h3>Web Developer</h3>
+                    <span class="role-badge">Contract</span>
+                  </div>
+                  <p class="timeline-org">Daystar University</p>
+                </div>
+                <time class="timeline-date">Sep 2026 – Dec 2026 · 4 mos</time>
+              </header>
+              <ul class="timeline-bullets">
+                <li>Built, refactored, and maintained institutional web sites, directorate pages, and Filament-based administrative dashboards using PHP, Laravel, Livewire, and Tailwind CSS.</li>
+                <li>Collaborated via GitHub pull requests to ship responsive front-end interfaces and manage MySQL database updates.</li>
+                <li>Ensured consistent site performance, reliability, and accessibility for university students and staff.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="chip">PHP</span>
+                <span class="chip">Laravel</span>
+                <span class="chip">Livewire</span>
+                <span class="chip">Filament</span>
+                <span class="chip">Tailwind CSS</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">GitHub PRs</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div>
+                  <div class="timeline-title-row">
+                    <h3>Developer</h3>
+                    <span class="role-badge">Internship</span>
+                  </div>
+                  <p class="timeline-org">DSL Systems and Solutions LTD</p>
+                </div>
+                <time class="timeline-date">Sep 2025 – Dec 2025 · 3 mos</time>
+              </header>
+              <ul class="timeline-bullets">
+                <li>Contributed to the Portal Team integrating Microsoft Dynamics 365 Business Central ERP systems with Laravel-based web portals.</li>
+                <li>Designed user-friendly web portal interfaces grounded in real business and client requirements.</li>
+                <li>Installed and configured Windows Servers and IIS to host multiple client portals with dependable uptime and accessibility.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="chip">Laravel</span>
+                <span class="chip">Dynamics 365 Business Central</span>
+                <span class="chip">Windows Server</span>
+                <span class="chip">IIS</span>
+                <span class="chip">ERP Portals</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <header class="timeline-header">
+                <div>
+                  <div class="timeline-title-row">
+                    <h3>Computer Lab Technician</h3>
+                    <span class="role-badge">Attachment</span>
+                  </div>
+                  <p class="timeline-org">Daystar University</p>
+                </div>
+                <time class="timeline-date">Sep 2021 – Dec 2021 · 4 mos</time>
+              </header>
+              <ul class="timeline-bullets">
+                <li>Diagnosed and resolved hardware and software failures while configuring workstations and managing campus network setups.</li>
+                <li>Executed structured cable management, migrated users from Google Email to Outlook, and configured Eduroam wireless access points across diverse student and staff devices.</li>
+                <li>Supported classroom readiness by setting up projectors and instructional hardware.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="chip">Networking</span>
+                <span class="chip">Eduroam</span>
+                <span class="chip">Hardware &amp; Software Support</span>
+                <span class="chip">Email Migration</span>
+                <span class="chip">Cable Management</span>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">03 / Projects</span>
+            <h2 id="projects-heading" class="section-title">Selected work</h2>
+            <p class="section-subtitle">
+              Web platforms, mobile commerce applications, and interactive games built across multiple stacks.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (5)</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="games" aria-pressed="false">Games</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Mkulima Connect -->
+          <article class="project-card reveal" data-category="web" data-project-id="mkulima-connect">
+            <div class="project-thumb thumb-agri" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none">
+                <rect x="24" y="22" width="312" height="136" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+                <circle cx="44" cy="40" r="4" fill="currentColor" fill-opacity="0.4"/>
+                <circle cx="58" cy="40" r="4" fill="currentColor" fill-opacity="0.4"/>
+                <circle cx="72" cy="40" r="4" fill="currentColor" fill-opacity="0.4"/>
+                <rect x="44" y="60" width="90" height="78" rx="8" fill="currentColor" fill-opacity="0.14"/>
+                <rect x="148" y="60" width="80" height="34" rx="6" fill="currentColor" fill-opacity="0.22"/>
+                <rect x="240" y="60" width="76" height="34" rx="6" fill="currentColor" fill-opacity="0.12"/>
+                <rect x="148" y="104" width="168" height="34" rx="6" fill="currentColor" fill-opacity="0.14"/>
+                <path d="M72 114c0-18 14-30 32-30-2 18-14 30-32 30z" fill="currentColor" fill-opacity="0.65"/>
+              </svg>
+              <span class="project-cat-badge">Web · Marketplace</span>
+            </div>
+            <div class="project-body">
+              <h3>Mkulima Connect</h3>
+              <p class="project-subtitle">Agricultural E-Commerce Platform</p>
+              <p class="project-desc">
+                A multi-vendor agricultural marketplace built with Laravel and PHP, enabling farmers and vendors
+                to list produce and connect directly with buyers online.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Laravel</span>
+                <span class="chip">PHP</span>
+                <span class="chip">MySQL</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-trigger" data-project-id="mkulima-connect">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Zabu Computers -->
+          <article class="project-card reveal" data-category="mobile" data-project-id="zabu-computers">
+            <div class="project-thumb thumb-mobile" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none">
+                <rect x="128" y="16" width="104" height="148" rx="18" fill="currentColor" fill-opacity="0.09" stroke="currentColor" stroke-opacity="0.28" stroke-width="2"/>
+                <rect x="164" y="24" width="32" height="4" rx="2" fill="currentColor" fill-opacity="0.35"/>
+                <rect x="142" y="42" width="76" height="40" rx="8" fill="currentColor" fill-opacity="0.22"/>
+                <rect x="142" y="90" width="34" height="34" rx="6" fill="currentColor" fill-opacity="0.16"/>
+                <rect x="184" y="90" width="34" height="34" rx="6" fill="currentColor" fill-opacity="0.16"/>
+                <rect x="142" y="134" width="76" height="14" rx="7" fill="currentColor" fill-opacity="0.4"/>
+                <rect x="44" y="54" width="64" height="64" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+                <rect x="252" y="64" width="64" height="54" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+              </svg>
+              <span class="project-cat-badge">Mobile · E-Commerce</span>
+            </div>
+            <div class="project-body">
+              <h3>Zabu Computers</h3>
+              <p class="project-subtitle">E-Commerce Application</p>
+              <p class="project-desc">
+                A cross-platform Flutter e-commerce application engineered for streamlined online computer product
+                listing, catalog browsing, and customer management.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Mobile UI</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-trigger" data-project-id="zabu-computers">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: NexovoFit -->
+          <article class="project-card reveal" data-category="web" data-project-id="nexovofit">
+            <div class="project-thumb thumb-fitness" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none">
+                <rect x="28" y="24" width="304" height="132" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+                <polyline points="52,126 102,94 148,108 202,62 252,78 304,46" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+                <circle cx="102" cy="94" r="5" fill="currentColor"/>
+                <circle cx="202" cy="62" r="5" fill="currentColor"/>
+                <circle cx="304" cy="46" r="6" fill="currentColor"/>
+                <rect x="52" y="136" width="60" height="8" rx="4" fill="currentColor" fill-opacity="0.25"/>
+                <rect x="124" y="136" width="90" height="8" rx="4" fill="currentColor" fill-opacity="0.18"/>
+              </svg>
+              <span class="project-cat-badge">Web · Fitness</span>
+            </div>
+            <div class="project-body">
+              <h3>NexovoFit</h3>
+              <p class="project-subtitle">Fitness Tracking System</p>
+              <p class="project-desc">
+                A responsive fitness tracking web system combining a clean Tailwind CSS interface with PHP (XAMPP)
+                backend operations for workout and progress tracking.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Tailwind CSS</span>
+                <span class="chip">PHP (XAMPP)</span>
+                <span class="chip">MySQL</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-trigger" data-project-id="nexovofit">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: 2D Game (Lua) -->
+          <article class="project-card reveal" data-category="games" data-project-id="lua-2d-game">
+            <div class="project-thumb thumb-game-lua" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none">
+                <rect x="32" y="24" width="296" height="132" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+                <rect x="54" y="116" width="76" height="16" rx="4" fill="currentColor" fill-opacity="0.35"/>
+                <rect x="156" y="92" width="68" height="16" rx="4" fill="currentColor" fill-opacity="0.35"/>
+                <rect x="242" y="68" width="62" height="16" rx="4" fill="currentColor" fill-opacity="0.35"/>
+                <circle cx="92" cy="96" r="14" fill="currentColor" fill-opacity="0.75"/>
+                <polygon points="274,40 280,52 292,54 283,62 285,74 274,68 263,74 265,62 256,54 268,52" fill="currentColor" fill-opacity="0.5"/>
+              </svg>
+              <span class="project-cat-badge">Game Dev · Lua</span>
+            </div>
+            <div class="project-body">
+              <h3>2D Arcade Game</h3>
+              <p class="project-subtitle">2D Game Development</p>
+              <p class="project-desc">
+                An interactive 2D game crafted in Lua centered on tight controls, real-time state updates,
+                and engaging core gameplay mechanics.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Lua</span>
+                <span class="chip">2D Mechanics</span>
+                <span class="chip">Game Loop</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-trigger" data-project-id="lua-2d-game">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Java-based Game -->
+          <article class="project-card reveal" data-category="games" data-project-id="java-game">
+            <div class="project-thumb thumb-game-java" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none">
+                <rect x="32" y="24" width="296" height="132" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.2"/>
+                <rect x="62" y="50" width="94" height="80" rx="10" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.3"/>
+                <rect x="204" y="50" width="94" height="80" rx="10" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-opacity="0.3"/>
+                <line x1="156" y1="90" x2="204" y2="90" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="0.6"/>
+                <circle cx="109" cy="90" r="18" fill="currentColor" fill-opacity="0.4"/>
+                <rect x="235" y="74" width="32" height="32" rx="6" fill="currentColor" fill-opacity="0.55"/>
+              </svg>
+              <span class="project-cat-badge">Game Dev · Java</span>
+            </div>
+            <div class="project-body">
+              <h3>Java-based Game</h3>
+              <p class="project-subtitle">Object-Oriented Game Development</p>
+              <p class="project-desc">
+                A structured game built in Java leveraging object-oriented programming principles, modular entity
+                hierarchies, and deterministic game logic.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Java</span>
+                <span class="chip">OOP</span>
+                <span class="chip">Game Logic</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-trigger" data-project-id="java-game">
+                  View Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Skills</span>
+          <h2 id="skills-heading" class="section-title">Technical toolkit</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, infrastructure, and creative tools used across academic, contract, and enterprise work.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-index">01</span>
+              <h3>Programming &amp; Web</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill skill-pill-primary">PHP (XAMPP)</span>
+              <span class="skill-pill skill-pill-primary">Laravel</span>
+              <span class="skill-pill skill-pill-primary">Livewire</span>
+              <span class="skill-pill skill-pill-primary">Filament</span>
+              <span class="skill-pill skill-pill-primary">JavaScript</span>
+              <span class="skill-pill skill-pill-primary">React</span>
+              <span class="skill-pill skill-pill-primary">Flutter</span>
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">Lua</span>
+              <span class="skill-pill">Visual Basic</span>
+              <span class="skill-pill">MySQL</span>
+            </div>
+          </article>
+
+          <article class="skill-group-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-index">02</span>
+              <h3>Systems, Networking &amp; Security</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill skill-pill-primary">Windows Server &amp; IIS</span>
+              <span class="skill-pill skill-pill-primary">Network Setup &amp; Troubleshooting</span>
+              <span class="skill-pill">Computer Security Essentials</span>
+              <span class="skill-pill">Linux (Kali)</span>
+              <span class="skill-pill">Windows OS</span>
+              <span class="skill-pill">Wireless APs (Eduroam)</span>
+              <span class="skill-pill">Email Migration (Google to Outlook)</span>
+              <span class="skill-pill">Hardware Diagnostics</span>
+            </div>
+          </article>
+
+          <article class="skill-group-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-index">03</span>
+              <h3>Enterprise &amp; Productivity</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill skill-pill-primary">Dynamics 365 Business Central</span>
+              <span class="skill-pill skill-pill-primary">Git &amp; GitHub</span>
+              <span class="skill-pill">QuickBooks</span>
+              <span class="skill-pill">MS Word</span>
+              <span class="skill-pill">MS Excel</span>
+              <span class="skill-pill">MS Access</span>
+              <span class="skill-pill">MS Publisher</span>
+            </div>
+          </article>
+
+          <article class="skill-group-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-index">04</span>
+              <h3>Design, Media &amp; Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Adobe Photoshop</span>
+              <span class="skill-pill">AutoCAD</span>
+              <span class="skill-pill">Radio Hosting</span>
+              <span class="skill-pill skill-pill-accent">English (Fluent)</span>
+              <span class="skill-pill skill-pill-accent">Kiswahili (Fluent)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & References Section -->
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Education</span>
+          <h2 id="education-heading" class="section-title">Academic background &amp; references</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="mono-tag">2023 – 2026</span>
+              <span class="gpa-badge">GPA 3.25 · 139 Credits</span>
+            </div>
+            <h3>Bachelor of Science in Applied Computer Science</h3>
+            <p class="edu-institution">Daystar University · School of Science, Engineering &amp; Public Health</p>
+            <p class="edu-summary">
+              Completed 100% of degree requirements across software engineering, internet applications, databases,
+              distributed systems, artificial intelligence, security, and mathematics.
+            </p>
+
+            <button
+              type="button"
+              class="accordion-trigger"
+              id="courseworkToggle"
+              aria-expanded="false"
+              aria-controls="courseworkPanel"
+            >
+              <span>View Key Computer Science Coursework</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="coursework-panel" id="courseworkPanel" hidden>
+              <ul class="coursework-list">
+                <li>Internet Applications Design &amp; Development (A-)</li>
+                <li>Computer Science Capstone Project (A-)</li>
+                <li>Structured Programming (A)</li>
+                <li>Computational Theory (A-)</li>
+                <li>Principles of Programming Languages (A-)</li>
+                <li>Human Computer Interaction (B+)</li>
+                <li>Computer Systems Security (B+)</li>
+                <li>Algorithms &amp; Data Structures</li>
+                <li>Advanced Database Management Systems</li>
+                <li>Mobile Application Development</li>
+                <li>Distributed Systems &amp; Applied AI</li>
+                <li>Linear Algebra (A) &amp; Probability Statistics (A)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="mono-tag">2019 – 2022</span>
+              <span class="gpa-badge">Completed</span>
+            </div>
+            <h3>Diploma in Information Communication Technology</h3>
+            <p class="edu-institution">Rift Valley Institute of Science and Technology</p>
+            <p class="edu-summary">
+              Comprehensive technical training in computer systems, programming fundamentals, networking,
+              database administration, and practical IT support.
+            </p>
+          </article>
+        </div>
+
+        <div class="references-banner reveal" aria-labelledby="references-heading">
+          <div>
+            <h3 id="references-heading">Professional &amp; Academic References</h3>
+            <p class="references-note">Direct contact details are available upon request to respect referee privacy.</p>
+          </div>
+          <div class="references-list">
+            <div class="ref-item">
+              <strong>Mr. Edwin Ragira</strong>
+              <span>HOD Computer Science, Daystar University</span>
+            </div>
+            <div class="ref-item">
+              <strong>Ms. Hellen Safu</strong>
+              <span>HR, DSL Systems and Solutions LTD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Contact</span>
+          <h2 id="contact-heading" class="section-title">Let's build something together</h2>
+          <p class="section-subtitle">
+            Interested in hiring me for a full-stack web developer role, software engineering position, or freelance build? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:zablonobel08@gmail.com" class="contact-value">zablonobel08@gmail.com</a>
+                  <button
+                    type="button"
+                    class="mini-copy-btn"
+                    data-copy-email="zablonobel08@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+254758432404" class="contact-value">+254 758 432 404</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location &amp; Languages</span>
+                <p class="contact-value-plain">Kenya · English &amp; Kiswahili</p>
+              </div>
+            </div>
+
+            <div class="social-links-card">
+              <p class="social-heading">Profiles</p>
+              <div class="social-row">
+                <!-- Update these hrefs with your GitHub and LinkedIn profile URLs -->
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.97 10.97 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9z"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="mailto:zablonobel08@gmail.com" class="social-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  <span>Email</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Jane Doe" required autocomplete="name" />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="email" placeholder="jane@company.com" required autocomplete="email" />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Software Developer Opportunity / Project Inquiry" required />
+              <span class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="5" placeholder="Tell me about the role, project, or timeline..." required></textarea>
+              <span class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <span>Send via Email App</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-hint">Opens your email client pre-filled to zablonobel08@gmail.com.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Zablon Obel. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div>
+          <span class="mono-tag" id="modalCategory">Category</span>
+          <h3 id="modalTitle">Project Title</h3>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="modal-body">
+        <p id="modalDescription"></p>
+        <h4>Key Highlights</h4>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <h4>Technology Stack</h4>
+        <div class="tag-row" id="modalStack"></div>
+      </div>
+
+      <footer class="modal-footer">
+        <a href="#contact" class="btn btn-primary btn-sm" id="modalInquireBtn">Ask About This Project</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="modalDismissBtn">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
